@@ -300,3 +300,10 @@ footer{
         height: 150px;
     }
 }
+
+/*  実績のサムネイル（背景画像） */
+.thumbnail1{
+    background-image: url(cafesample.png);
+    background-size: cover;
+    background-position: center;
+}
